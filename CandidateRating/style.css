@@ -1,0 +1,174 @@
+body{
+background:#f4f6fb;
+font-family:Inter, Arial;
+}
+
+.rating-wrapper{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+.rating-card{
+background:white;
+width:100%;
+max-width:420px;
+border-radius:10px;
+padding:20px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+
+.rating-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+}
+
+.rating-header h6{
+font-weight:600;
+margin-bottom:2px;
+}
+
+.rating-header p{
+font-size:12px;
+color:#6b7280;
+margin:0;
+}
+
+.edit-btn{
+background:#10b981;
+color:white;
+font-size:12px;
+padding:6px 10px;
+border:none;
+}
+
+/* RATING ROW */
+
+.rating-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:10px;
+font-size:13px;
+}
+
+/* STARS */
+
+.stars{
+display:flex;
+gap:3px;
+font-size:15px;
+}
+
+.stars i{
+color:#d1d5db;
+}
+
+.stars .active{
+color:#f59e0b;
+}
+
+/* OVERALL SCORE */
+
+.overall-score{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin:12px 0;
+font-size:13px;
+}
+
+.score{
+font-weight:600;
+color:#f59e0b;
+}
+
+/* NOTES */
+
+.admin-notes{
+margin-top:10px;
+}
+
+.notes-header{
+display:flex;
+justify-content:space-between;
+font-size:13px;
+margin-bottom:5px;
+}
+
+.editing{
+color:#10b981;
+font-size:12px;
+}
+
+textarea{
+font-size:12px;
+resize:none;
+height:90px;
+}
+
+/* FOOTER */
+
+.card-footer-actions{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:12px;
+}
+
+.char-count{
+font-size:11px;
+color:#6b7280;
+}
+
+.buttons{
+display:flex;
+gap:8px;
+}
+
+.cancel-btn{
+background:#f1f5f9;
+border:none;
+font-size:12px;
+padding:7px 12px;
+}
+
+.save-btn{
+background:#10b981;
+color:white;
+border:none;
+font-size:12px;
+padding:7px 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:576px){
+
+.rating-card{
+padding:16px;
+}
+
+.card-footer-actions{
+flex-direction:column;
+gap:10px;
+align-items:flex-start;
+}
+
+.buttons{
+width:100%;
+}
+
+.save-btn,
+.cancel-btn{
+flex:1;
+width:100%;
+}
+
+}

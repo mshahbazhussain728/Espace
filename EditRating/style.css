@@ -1,0 +1,134 @@
+body{
+background:#f4f6fb;
+font-family:Inter, Arial;
+}
+
+.rating-wrapper{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+.rating-modal{
+background:white;
+width:100%;
+max-width:480px;
+border-radius:10px;
+padding:22px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+
+.modal-header-custom{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+}
+
+.modal-header-custom h5{
+font-size:16px;
+font-weight:600;
+margin-bottom:3px;
+}
+
+.modal-header-custom p{
+font-size:12px;
+color:#6b7280;
+margin:0;
+}
+
+.close-btn{
+border:none;
+background:none;
+font-size:16px;
+color:#9ca3af;
+}
+
+/* RATING ROW */
+
+.rating-row{
+margin-bottom:16px;
+}
+
+.rating-row label{
+font-size:13px;
+font-weight:500;
+display:block;
+margin-bottom:6px;
+}
+
+/* STARS */
+
+.stars{
+display:flex;
+gap:6px;
+font-size:18px;
+}
+
+.stars i{
+color:#d1d5db;
+cursor:pointer;
+}
+
+.stars i.active{
+color:#f59e0b;
+}
+
+/* BUTTONS */
+
+.modal-actions{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+.cancel-btn{
+flex:1;
+background:#f1f5f9;
+border:none;
+font-size:13px;
+padding:10px;
+border-radius:8px;
+}
+
+.save-btn{
+flex:1;
+background:#10b981;
+color:white;
+border:none;
+font-size:13px;
+padding:10px;
+border-radius:8px;
+}
+
+/* HOVER */
+
+.save-btn:hover{
+background:#059669;
+}
+
+.cancel-btn:hover{
+background:#e5e7eb;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:576px){
+
+.rating-modal{
+padding:18px;
+}
+
+.modal-actions{
+flex-direction:column;
+}
+
+.save-btn,
+.cancel-btn{
+width:100%;
+}
+
+}

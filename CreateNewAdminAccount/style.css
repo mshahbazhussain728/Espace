@@ -1,0 +1,215 @@
+body{
+background:#f4f6fb;
+font-family:Inter, Arial;
+}
+
+.modal-wrapper{
+display:flex;
+align-items:center;
+justify-content:center;
+min-height:100vh;
+padding:20px;
+}
+
+.admin-modal{
+background:white;
+width:100%;
+max-width:540px;
+border-radius:10px;
+padding:24px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+
+.modal-header-custom{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+}
+
+.modal-header-custom h5{
+font-weight:600;
+font-size:16px;
+margin-bottom:3px;
+}
+
+.modal-header-custom p{
+font-size:12px;
+color:#6b7280;
+margin:0;
+}
+
+.close-btn{
+border:none;
+background:none;
+font-size:16px;
+color:#9ca3af;
+}
+
+/* INPUTS */
+
+.form-label{
+font-size:12px;
+font-weight:600;
+margin-bottom:4px;
+}
+
+.form-control{
+border-radius:8px;
+font-size:13px;
+padding:9px 10px;
+border:1px solid #e5e7eb;
+}
+
+.input-icon{
+position:relative;
+}
+
+.input-icon i{
+position:absolute;
+left:10px;
+top:50%;
+transform:translateY(-50%);
+color:#9ca3af;
+font-size:13px;
+}
+
+.input-icon input{
+padding-left:30px;
+}
+
+/* ROLE BUTTONS */
+
+.role-options{
+display:flex;
+gap:10px;
+}
+
+.role-card{
+border:1px solid #e5e7eb;
+padding:8px 14px;
+border-radius:8px;
+font-size:13px;
+cursor:pointer;
+display:flex;
+align-items:center;
+gap:6px;
+}
+
+.role-card input{
+display:none;
+}
+
+.role-card.active{
+background:#d1fae5;
+border-color:#10b981;
+color:#047857;
+}
+
+/* PASSWORD */
+
+.password-group{
+display:flex;
+gap:10px;
+}
+
+.generate-btn{
+background:#10b981;
+color:white;
+font-size:12px;
+border:none;
+padding:8px 14px;
+}
+
+/* PERMISSIONS */
+
+.permissions{
+display:flex;
+flex-direction:column;
+gap:6px;
+font-size:13px;
+}
+
+.permissions label{
+display:flex;
+align-items:center;
+gap:6px;
+}
+
+.permissions .disabled{
+color:#9ca3af;
+}
+
+/* EMAIL OPTION */
+
+.email-option{
+display:flex;
+align-items:center;
+gap:6px;
+font-size:13px;
+}
+
+input[type="checkbox"]{
+width:16px;
+height:16px;
+/* accent-color:#10b981; */
+color:white;
+background: #10b981;
+cursor:pointer;
+}
+
+
+.modal-actions{
+display:flex;
+gap:12px;
+margin-top:15px;
+}
+
+.cancel-btn{
+background:#f1f5f9;
+border:none;
+font-size:13px;
+padding:10px 20px;
+flex:1;
+border-radius:8px;
+}
+
+.create-btn{
+background:#10b981;
+color:white;
+font-size:13px;
+padding:10px 20px;
+border:none;
+flex:1;
+border-radius:8px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:6px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:576px){
+
+.admin-modal{
+padding:18px;
+}
+
+.password-group{
+flex-direction:column;
+}
+
+.modal-actions{
+flex-direction:column;
+gap:10px;
+}
+
+.create-btn,
+.cancel-btn{
+width:100%;
+}
+
+}

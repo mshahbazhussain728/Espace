@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Application Management</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<div>
+<h2>Application Management</h2>
+<p>Review and manage all submitted applications</p>
+</div>
+
+<button class="export-btn">
+<i class="fa-solid fa-download"></i> Export CSV
+</button>
+</div>
+
+
+<div class="toolbar">
+
+<input type="text" placeholder="Search applications..." class="search">
+
+<div class="filters">
+<button class="add-btn">+ Add</button>
+<span class="tab">Pending</span>
+<span class="tab">Approved</span>
+<span class="tab">Rejected</span>
+</div>
+
+</div>
+
+
+<table>
+
+<thead>
+<tr>
+<th>Applicant</th>
+<th>Gala Name</th>
+<th>Applied Date</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=1"><div><span>John Doe</span><small>john@email.com</small></div></td>
+<td>Spring Gala 2024</td>
+<td>Mar 10, 2024</td>
+<td><span class="status pending">Pending</span></td>
+<td class="actions">
+<button class="approve">Approve</button>
+<button class="reject">Reject</button>
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=2"><div><span>Courtney Henry</span><small>courtney@email.com</small></div></td>
+<td>Spring Gala 2024</td>
+<td>Mar 10, 2024</td>
+<td><span class="status pending">Pending</span></td>
+<td class="actions">
+<button class="approve">Approve</button>
+<button class="reject">Reject</button>
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=3"><div><span>Sarah Miller</span><small>sarah@email.com</small></div></td>
+<td>Summer Charity Event</td>
+<td>Mar 12, 2024</td>
+<td><span class="status approved">Approved</span></td>
+<td class="actions">
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=4"><div><span>Darrell Steward</span><small>darrell@email.com</small></div></td>
+<td>Spring Gala 2024</td>
+<td>Mar 10, 2024</td>
+<td><span class="status pending">Pending</span></td>
+<td class="actions">
+<button class="approve">Approve</button>
+<button class="reject">Reject</button>
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=5"><div><span>Michael Wong</span><small>wong@email.com</small></div></td>
+<td>Fall Fundraiser</td>
+<td>Mar 05, 2024</td>
+<td><span class="status rejected">Rejected</span></td>
+<td class="actions">
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=6"><div><span>Marvin McKinney</span><small>marvin@email.com</small></div></td>
+<td>Summer Charity Event</td>
+<td>Mar 12, 2024</td>
+<td><span class="status approved">Approved</span></td>
+<td class="actions">
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=7"><div><span>Robert Fox</span><small>robert@email.com</small></div></td>
+<td>Summer Charity Event</td>
+<td>Mar 12, 2024</td>
+<td><span class="status approved">Approved</span></td>
+<td class="actions">
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=8"><div><span>Brooklyn Simmons</span><small>brooklyn@email.com</small></div></td>
+<td>Fall Fundraiser</td>
+<td>Mar 08, 2024</td>
+<td><span class="status rejected">Rejected</span></td>
+<td class="actions">
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+<tr>
+<td class="user"><img src="https://i.pravatar.cc/40?img=9"><div><span>Michael Wilson</span><small>wilson@email.com</small></div></td>
+<td>Fall Fundraiser</td>
+<td>Mar 06, 2024</td>
+<td><span class="status rejected">Rejected</span></td>
+<td class="actions">
+<button class="icon-btn toggle-eye"><i class="fa-solid fa-eye"></i></button>
+<button class="view-btn">View Details</button>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+
+<script>
+
+const buttons=document.querySelectorAll(".toggle-eye");
+
+buttons.forEach(btn=>{
+btn.addEventListener("click",function(){
+
+const icon=this.querySelector("i");
+
+if(icon.classList.contains("fa-eye")){
+icon.classList.remove("fa-eye");
+icon.classList.add("fa-eye-slash");
+}
+else{
+icon.classList.remove("fa-eye-slash");
+icon.classList.add("fa-eye");
+}
+
+});
+});
+
+</script>
+
+</body>
+</html>

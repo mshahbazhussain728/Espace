@@ -1,0 +1,164 @@
+body{
+background:#f4f6fb;
+font-family:Inter, Arial;
+}
+
+.dashboard{
+padding:30px;
+}
+
+.title{
+font-weight:600;
+font-size:18px;
+}
+
+.subtitle{
+font-size:13px;
+color:#6b7280;
+}
+
+.add-admin{
+background:#10b981;
+color:white;
+border:none;
+font-size:13px;
+}
+
+/* STATS */
+
+.stat-card{
+background:white;
+padding:18px;
+border-radius:10px;
+display:flex;
+align-items:center;
+gap:15px;
+box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.icon{
+width:42px;
+height:42px;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+}
+
+.purple{background:#8b5cf6;}
+.green{background:#10b981;}
+.blue{background:#3b82f6;}
+.orange{background:#f59e0b;}
+
+.stat-info p{
+font-size:13px;
+color:#6b7280;
+margin:0;
+}
+
+.stat-info h4{
+font-size:18px;
+font-weight:600;
+}
+
+/* ADMIN INFO */
+
+.admin-info{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.admin-info img{
+width:40px;
+height:40px;
+border-radius:50%;
+}
+
+.avatar{
+width:40px;
+height:40px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-weight:600;
+background:#10b981;
+}
+
+.admin-info p{
+margin:0;
+font-size:11px;
+color:#6b7280;
+}
+
+/* ROLE SWITCH */
+
+.role-switch input{
+display:none;
+}
+
+.role-toggle{
+padding:5px 12px;
+font-size:12px;
+border-radius:20px;
+background:#d1fae5;
+color:#047857;
+cursor:pointer;
+}
+
+.role-toggle::before{
+content:"Sub Admin";
+}
+
+.role-switch input:checked + .role-toggle{
+background:#ede9fe;
+color:#6d28d9;
+}
+
+.role-switch input:checked + .role-toggle::before{
+content:"Super Admin";
+}
+
+/* ACTIONS */
+
+.actions button{
+border:none;
+width:32px;
+height:32px;
+border-radius:6px;
+margin-right:6px;
+}
+
+.edit{
+background:#d1fae5;
+color:#047857;
+}
+
+.delete{
+background:#fee2e2;
+color:#b91c1c;
+}
+
+.admin-table-card{
+border:none;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.dashboard{
+padding:15px;
+}
+
+.stat-card{
+flex-direction:column;
+align-items:flex-start;
+}
+
+}

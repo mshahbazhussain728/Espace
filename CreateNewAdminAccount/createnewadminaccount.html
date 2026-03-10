@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create New Admin</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="modal-wrapper">
+
+<div class="admin-modal">
+
+<!-- HEADER -->
+
+<div class="modal-header-custom">
+
+<div>
+<h5>Create New Admin Account</h5>
+<p>Add a new administrator to manage the platform</p>
+</div>
+
+<button class="close-btn">
+<i class="fa-solid fa-xmark"></i>
+</button>
+
+</div>
+
+<hr>
+
+
+<form>
+
+<!-- NAME -->
+
+<div class="row g-3">
+
+<div class="col-md-6">
+
+<label class="form-label">First Name *</label>
+
+<input type="text" class="form-control" placeholder="Enter first name">
+
+</div>
+
+<div class="col-md-6">
+
+<label class="form-label">Last Name *</label>
+
+<input type="text" class="form-control" placeholder="Enter last name">
+
+</div>
+
+</div>
+
+
+<!-- EMAIL -->
+
+<div class="mt-3">
+
+<label class="form-label">Email Address *</label>
+
+<div class="input-icon">
+
+<i class="fa-regular fa-envelope"></i>
+
+<input type="email" class="form-control" placeholder="admin@example.com">
+
+</div>
+
+</div>
+
+
+<!-- ROLE -->
+
+<div class="mt-3">
+
+<label class="form-label">Admin Role *</label>
+
+<div class="role-options">
+
+<label class="role-card active">
+
+<input type="radio" name="role" checked>
+
+<i class="fa-solid fa-user"></i>
+
+Sub Admin
+
+</label>
+
+
+<label class="role-card">
+
+<input type="radio" name="role">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+Super Admin
+
+</label>
+
+</div>
+
+</div>
+
+
+<!-- PASSWORD -->
+
+<div class="mt-3">
+
+<label class="form-label">Password *</label>
+
+<div class="password-group">
+
+<div class="input-icon">
+
+<i class="fa-solid fa-lock"></i>
+
+<input type="text" class="form-control" placeholder="Auto-generate secure password">
+
+</div>
+
+<button class="btn generate-btn">
+
+<i class="fa-solid fa-arrows-rotate"></i>
+
+Generate
+
+</button>
+
+</div>
+
+</div>
+
+
+<!-- PERMISSIONS -->
+
+<div class="mt-3">
+
+<label class="form-label">Permissions</label>
+
+<div class="permissions">
+
+<label>
+<input type="checkbox" checked>
+Manage Users
+</label>
+
+<label>
+<input type="checkbox" checked>
+Manage Classes & Scholarships
+</label>
+
+<label>
+<input type="checkbox" checked>
+Review Applications
+</label>
+
+<label class="disabled">
+<input type="checkbox" disabled>
+Manage Admins (Super Admin only)
+</label>
+
+</div>
+
+</div>
+
+
+<!-- EMAIL OPTION -->
+
+<div class="mt-3">
+
+<label class="email-option">
+
+<input type="checkbox" checked>
+
+Send welcome email with login credentials
+
+</label>
+
+</div>
+
+
+<hr>
+
+
+<!-- ACTION BUTTONS -->
+
+<div class="modal-actions">
+
+<button class="btn cancel-btn">
+
+Cancel
+
+</button>
+
+<button class="btn create-btn">
+
+<i class="fa-solid fa-user-plus"></i>
+
+Create Admin
+
+</button>
+
+</div>
+
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>

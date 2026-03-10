@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Announcements & Notifications</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container-fluid dashboard">
+
+<!-- PAGE HEADER -->
+
+<div class="page-header">
+
+<h4>Announcements & Notifications</h4>
+
+<p>Create and manage platform announcements</p>
+
+</div>
+
+
+<div class="row g-4">
+
+<!-- LEFT CARD -->
+
+<div class="col-lg-5">
+
+<div class="card dashboard-card">
+
+<div class="card-body">
+
+<h6 class="card-title">Create Announcement</h6>
+
+<p class="card-sub">Publish a new announcement or notification</p>
+
+
+<label class="form-label">Title</label>
+
+<input type="text" class="form-control" placeholder="Enter announcement title...">
+
+
+<label class="form-label mt-3">Message</label>
+
+<textarea class="form-control message-box" placeholder="Write your announcement message here..."></textarea>
+
+
+<label class="form-label mt-3">Target Audience</label>
+
+<select class="form-select">
+<option>All Users</option>
+</select>
+
+
+<div class="schedule-row mt-3">
+
+<label class="form-label">Schedule</label>
+
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox">
+</div>
+
+</div>
+
+
+<input type="text" class="form-control schedule-input" placeholder="Select date and time">
+
+
+<div class="form-check mt-3">
+
+<input class="form-check-input" type="checkbox" checked>
+
+<label class="form-check-label">
+Send push notification to users
+</label>
+
+</div>
+
+
+<div class="btn-group-row">
+
+<button class="btn publish-btn">Publish Now</button>
+
+<button class="btn draft-btn">Save as Draft</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT SIDE -->
+
+<div class="col-lg-7">
+
+<div class="card dashboard-card">
+
+<div class="card-body">
+
+<div class="announcement-header">
+
+<h6>Recent Announcements</h6>
+
+<div class="announcement-tabs">
+
+<span class="active">All</span>
+
+<span>Published</span>
+
+<span>Draft</span>
+
+</div>
+
+</div>
+
+
+<!-- ITEM -->
+
+<div class="announcement-item">
+
+<div class="announcement-top">
+
+<h6>New Gala Event Announced</h6>
+
+<span class="badge badge-green">Published</span>
+
+</div>
+
+<p class="date">March 15, 2024 at 2:30 PM</p>
+
+<p class="desc">
+Join us for our annual spring gala celebration. Applications are now open for all members.
+</p>
+
+
+<div class="announcement-footer">
+
+<div class="stats">
+
+<span><i class="fa-regular fa-eye"></i> 1,234 Views</span>
+
+<span><i class="fa-regular fa-users"></i> All Users</span>
+
+</div>
+
+<div class="actions">
+
+<button class="edit-btn">
+<i class="fa-regular fa-pen-to-square"></i> Edit
+</button>
+
+<button class="delete-btn">
+<i class="fa-regular fa-trash-can"></i> Delete
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ITEM -->
+
+<div class="announcement-item">
+
+<div class="announcement-top">
+
+<h6>System Maintenance Notice</h6>
+
+<span class="badge badge-green">Published</span>
+
+</div>
+
+<p class="date">March 14, 2024 at 10:00 AM</p>
+
+<p class="desc">
+The platform will undergo scheduled maintenance on March 20th from 2:00 AM to 4:00 AM EST.
+</p>
+
+
+<div class="announcement-footer">
+
+<div class="stats">
+
+<span><i class="fa-regular fa-eye"></i> 892 Views</span>
+
+<span><i class="fa-regular fa-users"></i> All Users</span>
+
+</div>
+
+<div class="actions">
+
+<button class="edit-btn">
+<i class="fa-regular fa-pen-to-square"></i> Edit
+</button>
+
+<button class="delete-btn">
+<i class="fa-regular fa-trash-can"></i> Delete
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- DRAFT -->
+
+<div class="announcement-item draft">
+
+<div class="announcement-top">
+
+<h6>Scholarship Applications Open</h6>
+
+<span class="badge badge-draft">Draft</span>
+
+</div>
+
+<p class="date">Draft - Not published yet</p>
+
+<div class="announcement-footer">
+
+<div class="stats">
+
+<span><i class="fa-regular fa-users"></i> All Users</span>
+
+</div>
+
+<div class="actions">
+
+<button class="edit-btn">
+<i class="fa-regular fa-pen-to-square"></i> Edit
+</button>
+
+<button class="publish-btn-small">
+<i class="fa-solid fa-paper-plane"></i> Publish
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
