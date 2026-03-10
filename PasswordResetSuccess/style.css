@@ -1,0 +1,123 @@
+body{
+background:#f4f6f8;
+font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+}
+
+.success-card{
+max-width:520px;
+width:100%;
+background:white;
+border-radius:14px;
+padding:40px 30px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.06);
+}
+
+.success-icon{
+width:90px;
+height:90px;
+background:#22c55e;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+font-size:42px;
+color:white;
+}
+
+.success-title{
+font-weight:700;
+margin-top:20px;
+font-size:26px;
+}
+
+.success-subtitle{
+color:#6c757d;
+font-size:14px;
+margin-bottom:25px;
+}
+
+.password-box{
+background:#fff4db;
+border-radius:10px;
+padding:16px;
+text-align:left;
+font-size:14px;
+margin-bottom:25px;
+color:#f59e0b;
+}
+
+.password-box strong{
+color:#f59e0b;
+}
+
+.password-box p{
+margin:6px 0 0;
+color:#f59e0b;
+}
+
+.password-box i{
+color:#f59e0b;
+margin-right:6px;
+}
+
+
+
+.next-section{
+text-align:left;
+}
+
+.next-section h6{
+font-weight:700;
+margin-bottom:15px;
+}
+
+.step{
+display:flex;
+gap:12px;
+margin-bottom:14px;
+}
+
+.step-icon{
+width:32px;
+height:32px;
+background:#ecfdf5;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#22c55e;
+font-size:16px;
+}
+
+.step small{
+display:block;
+color:#6c757d;
+}
+
+.btn-login{
+background:#22c55e;
+border:none;
+padding:12px;
+font-weight:600;
+border-radius:10px;
+margin-top:20px;
+color:white;
+}
+
+.btn-login:hover{
+background:#16a34a;
+}
+
+@media (max-width:576px){
+
+.success-card{
+padding:30px 20px;
+}
+
+.success-title{
+font-size:22px;
+}
+
+}

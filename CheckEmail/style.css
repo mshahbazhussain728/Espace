@@ -1,0 +1,189 @@
+body{
+background:#f3f4f6;
+font-family:"Segoe UI",sans-serif;
+}
+
+/* Wrapper */
+
+.page-wrapper{
+padding:20px;
+}
+
+/* Card */
+
+.main-card{
+background:white;
+border-radius:16px;
+padding:40px 35px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+/* Icon */
+
+.icon-circle{
+width:70px;
+height:70px;
+background:#10b981;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:0 auto 20px;
+color:white;
+font-size:24px;
+box-shadow:0 0 0 8px rgba(16,185,129,0.15);
+}
+
+/* Title */
+
+.title{
+font-weight:700;
+font-size:24px;
+}
+
+.subtitle{
+color:#6b7280;
+font-size:14px;
+margin-bottom:25px;
+}
+
+/* Email box */
+
+.email-box{
+background:#f3f4f6;
+padding:15px;
+border-radius:10px;
+margin-bottom:25px;
+text-align:left;
+}
+
+.email-label{
+font-size:13px;
+color:#6b7280;
+margin-bottom:5px;
+}
+
+.email-value{
+font-weight:500;
+color:#111827;
+}
+
+/* Steps */
+
+.steps{
+text-align:left;
+margin-bottom:25px;
+}
+
+.step{
+display:flex;
+align-items:flex-start;
+margin-bottom:15px;
+}
+
+.step-number{
+min-width:26px;
+height:26px;
+background:#10b981;
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:13px;
+margin-right:12px;
+font-weight:600;
+}
+
+.step p{
+margin:0;
+font-size:14px;
+color:#374151;
+}
+
+/* Expire box */
+
+.expire-box{
+background:#fff3e6;
+padding:15px;
+border-radius:10px;
+text-align:left;
+font-size:13px;
+margin-bottom:25px;
+}
+
+.expire-title{
+font-weight:600;
+color:#f59e0b;
+margin-bottom:5px;
+}
+
+/* Buttons */
+
+.open-btn{
+background:#10b981;
+border:none;
+font-weight:600;
+}
+
+.resend-btn{
+border:1px solid #d1d5db;
+font-weight:600;
+}
+
+/* Links */
+
+.back-login{
+display:block;
+margin-top:10px;
+color:#6b7280;
+font-size:14px;
+text-decoration:none;
+}
+
+.spam-text{
+font-size:12px;
+color:#9ca3af;
+margin-top:5px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width:768px){
+
+.main-card{
+padding:30px 25px;
+}
+
+.title{
+font-size:22px;
+}
+
+.icon-circle{
+width:60px;
+height:60px;
+font-size:20px;
+}
+
+}
+
+@media (max-width:480px){
+
+.main-card{
+padding:25px 20px;
+}
+
+.title{
+font-size:20px;
+}
+
+.subtitle{
+font-size:13px;
+}
+
+.step p{
+font-size:13px;
+}
+
+}

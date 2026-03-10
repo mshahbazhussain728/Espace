@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Profile</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container py-5">
+
+<div class="card profile-card p-4 shadow-sm">
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+
+<div>
+<h5 class="title">User Profile Details</h5>
+<p class="subtitle">Complete information and account status</p>
+</div>
+
+<button class="close-btn">
+<i class="bi bi-x"></i>
+</button>
+
+</div>
+
+<!-- User Info -->
+<div class="d-flex align-items-center gap-3 mb-3">
+
+<div class="avatar">
+<i class="bi bi-slash-circle"></i>
+</div>
+
+<div>
+<div class="d-flex align-items-center gap-2">
+<h5 class="mb-0">John Doe</h5>
+<span class="badge blocked-badge">Blocked</span>
+</div>
+
+<small class="text-muted">#USR-10234</small>
+</div>
+
+</div>
+
+<!-- Alert -->
+<div class="alert alert-blocked">
+
+<strong>This user account has been blocked by admin</strong><br>
+Blocked on: February 10, 2024
+
+</div>
+
+<!-- Details -->
+
+<div class="info-row">
+<span class="label">Business Name</span>
+<span class="value">TechCorp Industries Inc.</span>
+</div>
+
+<div class="info-row">
+<span class="label">Email Address</span>
+<span class="value">
+<i class="bi bi-clipboard"></i>
+john.doe@example.com
+</span>
+</div>
+
+<div class="info-row">
+<span class="label">Phone Number</span>
+<span class="value">+1 (514) 555-0123</span>
+</div>
+
+<div class="info-row">
+<span class="label">Subscription</span>
+<span class="value">Pro Plan</span>
+</div>
+
+<div class="info-row border-0">
+<span class="label">Joined Date</span>
+<span class="value">Jan 15, 2024</span>
+</div>
+
+<!-- Buttons -->
+<div class="row mt-4 g-3">
+
+<div class="col-md-6">
+<button class="btn btn-unblock w-100">
+<i class="bi bi-lock"></i> Unblock User
+</button>
+</div>
+
+<div class="col-md-6">
+<button class="btn btn-edit w-100">
+<i class="bi bi-pencil"></i> Edit User Profile
+</button>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
